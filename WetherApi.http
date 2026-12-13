@@ -9,3 +9,8 @@ GET {{WetherApi_HostAddress}}/api/Weather?city=Одесса
 Accept: application/json
 
 ###
+
+GET {{WetherApi_HostAddress}}/api/Geocoding?city=Одесса
+Accept: application/json
+
+###
